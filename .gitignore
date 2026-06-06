@@ -1,2 +1,5 @@
 /vendor/
 composer.lock
+
+# Claude scratch: decoded Drive docs for the persuasion-doctrine audit (not a deliverable)
+.doctrine_work/
